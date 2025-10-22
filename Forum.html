@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real Visuals Forum</title>
+  <link rel="stylesheet" href="forum.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #1b1f1e;
+      color: white;
+    }
+
+    /* --- Menu Bar --- */
+    .menu-bar {
+      background-color: #0d1818;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: #25D366;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #128C7E;
+      box-shadow: 0 0 8px #25D366;
+    }
+
+    nav a.active {
+      background-color: #25D366;
+      color: #fff;
+    }
+
+    /* --- Hero Section --- */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    }
+
+    .hero h1 {
+      color: #25D366;
+      font-size: 30px;
+    }
+
+    .hero p {
+      line-height: 1.8;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #ddd;
+    }
+
+    .hero h2 {
+      color: #25D366;
+      margin-top: 25px;
+    }
+
+    ul {
+      max-width: 700px;
+      margin: 10px auto 30px auto;
+      text-align: left;
+      padding-left: 20px;
+      line-height: 1.8;
+    }
+
+    /* --- WhatsApp Button --- */
+    .btn {
+      background-color: #25D366;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #128C7E;
+    }
+
+    /* --- Contact Section --- */
+    #contact {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: #111;
+    }
+
+    #contact h3 {
+      color: #25D366;
+      margin-bottom: 10px;
+    }
+
+    #contact li {
+      list-style: none;
+      line-height: 1.8;
+    }
+
+    /* --- Footer --- */
+    footer {
+      text-align: center;
+      padding: 12px;
+      background-color: #0d1818;
+      color: white;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ MENU BAR -->
+  <header>
+    <style>
+    /* --- Responsive Menu Bar --- */
+.menu-bar {
+  background-color: #0d1818;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: #25D366;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 1px;
+}
+
+.menu-links {
+  display: flex;
+  gap: 15px;
+}
+
+.menu-links a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+.menu-links a:hover {
+  background-color: #128C7E;
+  box-shadow: 0 0 8px #25D366;
+}
+
+.menu-links a.active {
+  background-color: #25D366;
+  color: #fff;
+}
+
+/* --- Hamburger Icon --- */
+.menu-icon {
+  display: none;
+  font-size: 26px;
+  color: #25D366;
+  cursor: pointer;
+}
+
+/* --- Responsive (for phone screens) --- */
+#menu-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .menu-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: #0d1818;
+    flex-direction: column;
+    width: 180px;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  }
+
+  #menu-toggle:checked + .menu-icon + .menu-links {
+    display: flex;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .menu-links a {
+    padding: 12px;
+    text-align: center;
+  }
+}
+    </style>
+
+  <div class="menu-bar">
+    <h2 class="logo">🎨 Real Visuals</h2>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+    <nav class="menu-links">
+      <a href="index.html">Home</a>
+      <a href="update.html">Updates</a>
+      <a href="tutorials.html">Tutorials</a>
+      <a href="about.html">About</a>
+      <a href="Forum.html" class="active">Forum</a>
+    </nav>
+  </div>
+</header>
+
+  <!-- ✅ HERO SECTION -->
+  <section class="hero">
+    <h1>Community Forum</h1>
+    <p>Welcome to the <strong>Real Visuals Forum</strong> — a space for creatives, clients, and supporters to connect, share ideas, and discuss anything about design, media, and creativity.</p>
+
+    <h2>💡 What You Can Do Here:</h2>
+    <ul>
+      <li>Ask questions about graphic design, video editing, or web development.</li>
+      <li>Share your ideas or projects for feedback.</li>
+      <li>Request tutorials or design advice.</li>
+      <li>Collaborate with others or find inspiration.</li>
+    </ul>
+
+    <h2>📢 Forum Rules:</h2>
+    <ul>
+      <li>Be respectful to others — no hate speech or spam.</li>
+      <li>Keep discussions creative and professional.</li>
+      <li>Do not share personal or sensitive information.</li>
+      <li>Use clear titles for your posts or questions.</li>
+    </ul>
+
+    <h2>🗨️ Follow The WhatssApp Channel</h2>
+    <p>If you want to join the forum for quicker updates and discussions, please follow our WhatsApp Channel 👇</p>
+    <a href="https://whatsapp.com/channel/0029Vb9dy2u0rGiF6jAYE52n" target="_blank" class="btn">
+      💬 Join Our Channel
+    </a>
+  </section>
+
+  <!-- ✅ CONTACT -->
+  <section id="contact">
+    <h3>📞 Contact Me</h3>
+    <ul>
+      <li>• +265 996 355 472</li>
+      <li>• +265 886 707 288</li>
+      <li>• +265 893 331 701</li>
+      <li>• Email: <a href="mailto:realvisualsgraphix@gmail.com" style="color:#25D366;">realvisualsgraphix@gmail.com</a></li>
+    </ul>
+    <p>Follow us on <strong>Facebook</strong> | <strong>Instagram</strong> | <strong>TikTok</strong></p>
+  </section>
+
+  <!-- ✅ LOCATION -->
+  <section style="text-align:center; padding:20px;">
+    <h3>📍 Location</h3>
+    <p>• Lilongwe, Malawi 🇲🇼<br>• Area 18, Sent</p>
+  </section>
+
+  <!-- ✅ TERMS BUTTON -->
+  <a href="terms and conditions.html" style="position: fixed; bottom: 15px; right: 15px; background:#25D366; color:#fff; padding:6px 10px; border-radius:5px; text-decoration:none; font-size:12px; box-shadow:0 2px 6px rgba(0,0,0,0.3);">
+    Terms & Cond...
+  </a>
+
+  <!-- ✅ FOOTER -->
+  <footer>
+    © Precious. All rights reserved
+  </footer>
+
+</body>
+</html>

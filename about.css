@@ -1,0 +1,84 @@
+header {
+    background-color: #535465;
+    margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  border: 20px;
+  
+}
+.topnav {
+  overflow: hidden;
+  background-color:  #128C7E;
+}
+
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  height: 20px;
+}
+
+
+
+body {
+  background-color: darkslategray;
+  
+}
+
+h1,h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    text-shadow: 5px;
+    color : white;
+    text-align: center;
+    
+}
+
+p1 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    color : white;
+    text-align: center;
+    
+}
+
+.button {
+    background-color: #535465;
+    font-family: 'Times New Roman', Times, serif;
+    background-size: 10px;
+    font-size: 20px;
+    font-style: bold;
+    color : #535465;
+    text-align: center;
+    padding: center;
+    border-radius: 5px;
+    border-color: ghostwhite;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    width: auto;
+    height: 40px;
+}
+
+
+a {
+    color:  #25D366;;
+    text-decoration: none;
+}
+
+
+
+
+h3, p3 {
+    font-size: 10px;
+    text-align: center;
+    color : white;
+}
+
+h6 {
+    color: white;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 6px;
+}

@@ -1,0 +1,85 @@
+header {
+    background-color: #A50202;
+    margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.topnav {
+  overflow: hidden;
+  background-color: #535465;
+}
+
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+
+
+
+body {
+    background-color: darkslategray;
+
+}
+
+h1,h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    text-shadow: 5px;
+    color : white;
+    text-align: center;
+    
+}
+
+p1 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    color : white;
+    text-align: center;
+    
+}
+
+.button, button {
+    background-color: #535465;
+    font-family: 'Times New Roman', Times, serif;
+    background-size: 10px;
+    font-size: 20px;
+    font-style: bold;
+    color : #535465;
+    text-align: center;
+    padding: center;
+    border-radius: 5px;
+    border-color: ghostwhite;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    width: auto;
+    height: 40px;
+    text-decoration: none;
+}
+
+
+a {
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+
+
+
+
+h3, p3 {
+    font-size: 15px;
+    text-align: left;
+    color : white;
+}
+
+h6 {
+    color: white;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 15;
+}

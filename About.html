@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real Visuals Production | About Precious</title>
+  <link rel="stylesheet" href="about.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: darkslategray;
+      color: white;
+    }
+
+    /* --- Menu Bar --- */
+    .menu-bar {
+      background-color: #0d1818;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: #25D366;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #128C7E;
+      box-shadow: 0 0 8px #25D366;
+    }
+
+    nav a.active {
+      background-color: #25D366;
+      color: #fff;
+    }
+
+    /* --- Hero Section --- */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    }
+
+    .hero h1 {
+      color: #25D366;
+      font-size: 30px;
+    }
+
+    .hero p {
+      line-height: 1.8;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #ddd;
+    }
+
+    /* --- Services Section --- */
+    .services {
+      background-color: darkslategray;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .services h2 {
+      color: #25D366;
+      margin-bottom: 20px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .service-box {
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+      transition: 0.3s;
+    }
+
+    .service-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    }
+
+    /* --- Testimonials --- */
+    .testimonials {
+      background-color: #0f2027;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .testimonials h2 {
+      color: #25D366;
+      margin-bottom: 15px;
+    }
+
+    .testimonial {
+      max-width: 600px;
+      margin: 10px auto;
+      font-style: italic;
+      color: #ccc;
+    }
+
+    /* --- Contact Section --- */
+    #contact {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: #0f2027;
+    }
+
+    #contact h3 {
+      color: #25D366;
+      margin-bottom: 10px;
+    }
+
+    #contact li {
+      list-style: none;
+      line-height: 1.8;
+    }
+
+    /* --- Footer --- */
+    footer {
+      text-align: center;
+      padding: 12px;
+      background-color: #0d1818;
+      color: white;
+      font-size: 13px;
+    }
+
+    /* --- Button --- */
+    .btn {
+      background-color: #25D366;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #128C7E;
+    }
+
+    /* --- Responsive --- */
+    @media (max-width: 768px) {
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ MENU BAR -->
+  <header>
+      <style>
+  /* --- Responsive Menu Bar --- */
+.menu-bar {
+  background-color: #0d1818;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+    
+    .logo {
+  color: #25D366;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 1px;
+}
+
+.menu-links {
+  display: flex;
+  gap: 15px;
+}
+    
+    .menu-links a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+.menu-links a:hover {
+  background-color: #128C7E;
+  box-shadow: 0 0 8px #25D366;
+}
+    
+    .menu-links a.active {
+  background-color: #25D366;
+  color: #fff;
+}
+
+/* --- Hamburger Icon --- */
+.menu-icon {
+  display: none;
+  font-size: 26px;
+  color: #25D366;
+  cursor: pointer;
+}
+    
+    /* --- Responsive (for phone screens) --- */
+#menu-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .menu-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: #0d1818;
+    flex-direction: column;
+    width: 180px;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  }
+
+  #menu-toggle:checked + .menu-icon + .menu-links {
+    display: flex;
+  }
+  
+  .menu-icon {
+    display: block;
+  }
+
+  .menu-links a {
+    padding: 12px;
+    text-align: center;
+  }
+}
+  </style>
+     <div class="menu-bar">
+    <h2 class="logo">🎨 Real Visuals</h2>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+    <nav class="menu-links">
+      <a href="index.html">Home</a>
+      <a href="update.html">Updates</a>
+      <a href="tutorials.html">Tutorials</a>
+      <a href="about.html" class="active">About</a>
+      <a href="Forum.html">Forum</a>
+    </nav>
+  </div>
+</header>
+  </header>
+
+  <!-- ✅ HERO -->
+  <section class="hero">
+    <h1>Learn More About Me</h1>
+    <p>
+      Hey there! I'm <strong>Precious Phillimon</strong>, a creative designer and media producer from Malawi. 
+      I bring imagination to life through visuals that inspire emotion, tell stories, and connect people.
+    </p>
+  </section>
+
+  <!-- ✅ SERVICES -->
+  <section class="services">
+    <h2>💼 My Services</h2>
+    <div class="service-grid">
+      <div class="service-box">🎨 <b>Graphic Design</b><br>Logos, Posters, Flyers, Banners, and Social Media Art.</div>
+      <div class="service-box">🎬 <b>Video Editing</b><br>Professional short films, ads, and cinematic storytelling.</div>
+      <div class="service-box">💻 <b>Web Design</b><br>Modern and responsive websites for personal or business use.</div>
+      <div class="service-box">📸 <b>Brand Identity</b><br>Visual branding and creative strategy for businesses.</div>
+      <div class="service-box">📱 <b>Social Media Content</b><br>Stylish videos, motion graphics, and engagement visuals.</div>
+      <div class="service-box">🧠 <b>Creative Consultancy</b><br>Helping brands grow through design and storytelling.</div>
+    </div>
+  </section>
+
+  <!-- ✅ TESTIMONIALS -->
+  <section class="testimonials">
+    <h2>💬 What Clients Say</h2>
+    <div class="testimonial">“Precious transformed my brand — his designs made my business stand out online.” – <strong>Client A</strong></div>
+    <div class="testimonial">“Professional, creative, and delivers on time every time.” – <strong>Client B</strong></div>
+  </section>
+
+  <!-- ✅ CONTACT -->
+  <section id="contact">
+    <h3>📞 Contact Me</h3>
+    <ul>
+      <li>• +265 996 355 472</li>
+      <li>• +265 886 707 288</li>
+      <li>• +265 893 331 701</li>
+      <li>• Email: <a href="mailto:realvisualsgraphix@gmail.com" style="color:#25D366;">realvisualsgraphix@gmail.com</a></li>
+    </ul>
+    <p>Follow us on <strong>Facebook</strong> | <strong>Instagram</strong> | <strong>TikTok</strong></p>
+
+    <a href="https://wa.me/265893331701?text=Hi%20Precious!%20I%20want%20to%20learn%20more%20about%20your%20work." class="btn">💬 Chat on WhatsApp</a>
+  </section>
+
+  <!-- ✅ LOCATION -->
+  <section style="background-color: #0f2027;text-align:center; padding:20px;">
+    <h3>📍 Location</h3>
+    <p>• Lilongwe, Malawi 🇲🇼<br>• Area 18, Sent</p>
+  </section>
+
+<!-- ✅ Terms Button -->
+<a href="terms and conditions.html" 
+   style="position: fixed; bottom: 15px; right: 15px; background:#25D366; 
+          color:#fff; padding:6px 10px; border-radius:5px; 
+          text-decoration:none; font-size:12px; box-shadow:0 2px 6px rgba(0,0,0,0.3);">
+  Terms & Cond...
+</a>
+
+  <!-- ✅ FOOTER -->
+  <footer>
+    © Precious. All rights reserved
+  </footer>
+
+</body>
+</html>

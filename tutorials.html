@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real Visuals Production | Tutorials</title>
+  <link rel="stylesheet" href="tutorials.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: darkslategray;
+      color: white;
+    }
+
+    /* --- Menu Bar --- */
+    .menu-bar {
+      background-color: #0d1818;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: #25D366;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #128C7E;
+      box-shadow: 0 0 8px #25D366;
+    }
+
+    nav a.active {
+      background-color: #25D366;
+      color: #fff;
+    }
+
+    /* --- Hero Section --- */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    }
+
+    .hero h1 {
+      color: #25D366;
+      font-size: 30px;
+    }
+
+    .hero p {
+      line-height: 1.8;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #ddd;
+    }
+
+    /* --- Tutorial Grid --- */
+    .tutorial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .tutorial-card {
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .tutorial-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    }
+
+    .tutorial-card h2 {
+      color: #25D366;
+      font-size: 18px;
+    }
+
+    .tutorial-card p {
+      color: #ccc;
+      line-height: 1.5;
+      margin: 10px 0;
+    }
+
+    .tutorial-card a {
+      display: inline-block;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    .tutorial-card a:hover {
+      background-color: #128C7E;
+    }
+
+    /* --- Contact Section --- */
+    #contact {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);;
+    }
+
+    #contact h3 {
+      color: #25D366;
+      margin-bottom: 10px;
+    }
+
+    #contact li {
+      list-style: none;
+      line-height: 1.8;
+    }
+
+    /* --- Footer --- */
+    footer {
+      text-align: center;
+      padding: 12px;
+      background-color: darkslategray;
+      color: white;
+      font-size: 13px;
+    }
+
+    /* --- WhatsApp Button --- */
+    .btn {
+      background-color: #25D366;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #128C7E;
+    }
+
+    /* --- Responsive --- */
+    @media (max-width: 768px) {
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ MENU BAR -->
+  <header>
+    <style>
+    /* --- Responsive Menu Bar --- */
+.menu-bar {
+  background-color: #0d1818;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: #25D366;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 1px;
+}
+
+.menu-links {
+  display: flex;
+  gap: 15px;
+}
+
+.menu-links a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+.menu-links a:hover {
+  background-color: #128C7E;
+  box-shadow: 0 0 8px #25D366;
+}
+
+.menu-links a.active {
+  background-color: #25D366;
+  color: #fff;
+}
+
+/* --- Hamburger Icon --- */
+.menu-icon {
+  display: none;
+  font-size: 26px;
+  color: #25D366;
+  cursor: pointer;
+}
+
+/* --- Responsive (for phone screens) --- */
+#menu-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .menu-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: #0d1818;
+    flex-direction: column;
+    width: 180px;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  }
+
+  #menu-toggle:checked + .menu-icon + .menu-links {
+    display: flex;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .menu-links a {
+    padding: 12px;
+    text-align: center;
+  }
+}
+    </style>
+  
+  <div class="menu-bar">
+    <h2 class="logo">🎨 Real Visuals</h2>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+    <nav class="menu-links">
+      <a href="index.html">Home</a>
+      <a href="update.html">Updates</a>
+      <a href="tutorials.html" class="active">Tutorials</a>
+      <a href="about.html">About</a>
+      <a href="Forum.html">Forum</a>
+    </nav>
+  </div>
+</header>
+
+  <!-- ✅ HERO -->
+  <section class="hero">
+    <h1>Tutorials & Learning</h1>
+    <p>
+      Welcome! Here I share lessons on <strong>graphic design, video editing, web design</strong> and more.
+      Step-by-step tutorials to help you improve your skills. 🎨
+    </p>
+  </section>
+  
+
+  <!-- ✅ TUTORIAL GRID -->
+  <section class="tutorial-grid">
+    <!-- Tutorial Card 1 -->
+    <div class="tutorial-card">
+      <h2>How to Design a Logo in Pixellab</h2>
+      <p>Learn how to create a professional logo from scratch using free tools.</p>
+      <a href="https://m.youtube.com/watch?si=ZjTRPi3VpOuq8_q8&v=2QdjExEqx0M&feature=youtu.be" target="_blank">▶ Watch Tutorial</a>
+    </div>
+
+    <!-- Tutorial Card 2 -->
+    <div class="tutorial-card">
+      <h2>Design a T-shirt with Photopea</h2>
+      <p>A step-by-step guide to design a T-shirt using Photopea (Photoshop mobile alternative).</p>
+      <a href="https://youtu.be/J3uv5Y4_LMQ?si=KIWBEgQbpuMJ3BIh" target="_blank">▶ Watch Tutorial</a>
+    </div>
+
+    <!-- Tutorial Card 3 -->
+    <div class="tutorial-card">
+      <h2>Download Fonts for Your Designs</h2>
+      <p>Learn how to download fonts for creative design projects.</p>
+      <a href="https://youtu.be/0Rkau69IzHc?si=7UrECMF-f9ofpDlw" target="_blank">▶ Watch Tutorial</a>
+    </div>
+
+    <!-- Tutorial Card 4 -->
+    <div class="tutorial-card">
+      <h2>Photoshop Basics for Beginners</h2>
+      <p>Learn the basics of Photopea / Photoshop to start designing confidently.</p>
+      <a href="https://youtu.be/H5wDgbqaC7c?si=rv1bejP1oNZR1ZxV" target="_blank">▶ Watch Tutorial</a>
+    </div>
+
+    <!-- Tutorial Card 5 -->
+    <div class="tutorial-card">
+      <h2>How to Design a Logo Part 2</h2>
+      <p>Advanced tips for designing logos using Pixellab.</p>
+      <a href="https://youtu.be/34mkuV_a0tY?si=xdA6Z3_-iBO10JNe" target="_blank">▶ Watch Tutorial</a>
+    </div>
+
+    <!-- Tutorial Card 6 -->
+    <div class="tutorial-card">
+      <h2>Design a Birthday Flyer</h2>
+      <p>Create stunning birthday flyers with easy steps in Pixellab.</p>
+      <a href="https://youtu.be/APyyj6khZUc?si=QtaKoEnF0hg4zqXz" target="_blank">▶ Watch Tutorial</a>
+    </div>
+  </section>
+
+  <!-- ✅ WHATSAPP CTA -->
+  <div style="text-align:center; margin:40px 0;">
+    <a href="https://wa.me/265893331701?text=Hi%20Precious!%20I%20want%20to%20learn%20from%20your%20tutorials." class="btn">
+      💬 Contact Me for Custom Lessons
+    </a>
+  </div>
+
+  <!-- ✅ CONTACT -->
+  <small>
+  <section id="contact">
+    <h3>📞 Contact Me</h3>
+    <ul>
+      <li>• +265 996 355 472</li>
+      <li>• +265 886 707 288</li>
+      <li>• +265 893 331 701</li>
+      <li>• Email: <a href="mailto:realvisualsgraphix@gmail.com" style="color:#25D366;">realvisualsgraphix@gmail.com</a></li>
+    </ul>
+    <p>Follow us on <strong>Facebook</strong> | <strong>Instagram</strong> | <strong>TikTok</strong></p>
+  </section>
+
+  <!-- ✅ LOCATION -->
+  <section style="background: linear-gradient(to right, #0f2027, #203a43, #2c5364);text-align:center; padding:20px;">
+    <h3>📍 Location</h3>
+    <p>• Lilongwe, Malawi 🇲🇼<br>• Area 18, Sent</p>
+  </section>
+  </small>
+
+  <!-- ✅ TERMS BUTTON -->
+  <a href="terms and conditions.html" style="position: fixed; bottom: 15px; right: 15px; background:#25D366; color:#fff; padding:6px 10px; border-radius:5px; text-decoration:none; font-size:12px; box-shadow:0 2px 6px rgba(0,0,0,0.3);">
+    Terms & Cond...
+  </a>
+
+  <!-- ✅ FOOTER -->
+  <footer>
+    © Precious. All rights reserved
+  </footer>
+
+</body>
+</html>

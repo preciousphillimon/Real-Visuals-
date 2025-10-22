@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Precious | My Collections</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(to right,        #0f2027, #203a43, #2c5364);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: linear-gradient(to right,        #0f2027, #203a43, #2c5364);
+      padding: 15px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 22px;
+      color: white;
+      margin: 0;
+    }
+  
+  /* Search & Filter Bar */
+    .filters {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+      gap: 10px;
+    }
+  
+  filters input, .filters select {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 10px;
+      outline: none;
+      background: darkslategray;
+      color: #fff;
+      font-size: 15px;
+      box-shadow: 0 2px 10px rgba(0, 255, 200, 0.15);
+    }
+
+    header a {
+      color: #fff;
+      text-decoration: none;
+      background: darkslategray;
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 30px;
+    }
+
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+   background: darkslategray;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0, 255, 200, 0.15);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 25px rgba(0, 255, 200, 0.25);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h3 {
+      margin: 0;
+      color: #00ffc6;
+      font-size: 18px;
+    }
+
+    .card-content p {
+      color: #bbb;
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: #00ffc6;
+      color: #000;
+      padding: 8px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #00e6b3;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎨 My Collections</h1>
+    <a href="index.html">🏠 Home</a>
+  </header>
+
+  <div class="container">
+    
+    <div class="filters">
+      <input type="text" id="searchInput" placeholder="🔍 Search work...">
+      <select id="filterSelect">
+        <option value="all">All Categories</option>
+        <option value="poster">Posters</option>
+        <option value="logo">Logos</option>
+        <option value="video">Videos</option>
+        <option value="web">Web Designs</option>
+      </select>
+    </div>
+    
+    <div class="collection-grid">
+      
+      <div class="card">
+        <img src="Izozo.jpg" alt="Design 1">
+        <div class="card-content">
+          <h3>Creative Poster</h3>
+          <p>A modern poster design showcasing brand identity.</p>
+          <a href="Izozo.jpg" href="Izozo.jpg"class="btn">View Work</a>
+         
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="IMG-20250320-WA0075.jpg" alt="Design 2">
+        <div class="card-content">
+          <h3>Logo Concept</h3>
+          <p>Minimal logo created for a client in 2025.</p>
+          <a href="IMG-20250320-WA0075.jpg" class="btn">View Work</a>
+        </div>
+      </div>
+      
+       <div class="card">
+        <img src="logo 1.jpg" alt="Design 6">
+        <div class="card-content">
+          <h3>Logo concept</h3>
+          <p>Miniral logo created for client in 2025</p>
+          <a href="IMG-20250331-WA0021.jpg" class="btn">View Work</a>
+        </div>
+      </div>
+      
+      <div class="card">
+        <img src="logo 2.jpg" alt="Design 3
+          7">
+        <div class="card-content">
+          <h3>Logo concept</h3>
+          <p>Miniral logo created for client in 2025</p>
+          <a href="logo 2.jpg" class="btn">View Work</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="IMG-20250331-WA0021.jpg" alt="Design 3">
+        <div class="card-content">
+          <h3>Social Media Post</h3>
+          <p>Eye-catching post made for product advertising.</p>
+          <a href="IMG-20250331-WA0021.jpg" class="btn">View Work</a>
+        </div>
+      </div>
+      
+            <div class="card">
+        <img src="movie.jpg" alt="Design 4">
+        <div class="card-content">
+          <h3>Film Poster</h3>
+          <p>Designed a cinematic poster with moody lightinh and dramatic tones</p>
+          <a href="movie.jpg" class="btn">View Work</a>
+        </div>
+      </div>
+      
+       <div class="card">
+        <img src="OUTSIDE PANJA.jpg" alt="Design 5">
+        <div class="card-content">
+          <h3>T-shirt Design</h3>
+          <p>Eye-catching t-shirt made with Psd t-shirts and cool fonts and logo on it</p>
+          <a href="OUTSIDE PANJA.jpg" class="btn">View Work</a>
+        </div>
+      </div>
+      
+       <div class="card">
+        <img src="GHETTO PIANO.jpg" alt="Design 6">
+        <div class="card-content">
+          <h3>Music artwork</h3>
+          <p>This is an artwork made by binchy background, cool fonts amd an artst who sing the song.</p>
+          <a href="GHETTO PIANO.jpg" class="btn">View Work</a>
+        </div>
+      </div>
+      
+       <div class="card">
+        <img src="FB profile.jpg" alt="Design ⁷">
+        <div class="card-content">
+          <h3>Social Media Post</h3>
+          <p>Eye-catching post made for product advertising.</p>
+          <a href="FB profile.jpg" class="btn">View Work</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    const searchInput = document.getElementById("searchInput");
+    const filterSelect = document.getElementById("filterSelect");
+    const collectionGrid = document.getElementById("collectionGrid");
+    const cards = collectionGrid.getElementsByClassName("card");
+
+    // Search function
+    searchInput.addEventListener("input", () => {
+      const searchTerm = searchInput.value.toLowerCase();
+      Array.from(cards).forEach(card => {
+        const title = card.querySelector("h3").textContent.toLowerCase();
+        card.style.display = title.includes(searchTerm) ? "block" : "none";
+      });
+    });
+
+    // Filter function
+    filterSelect.addEventListener("change", () => {
+      const category = filterSelect.value;
+      Array.from(cards).forEach(card => {
+        if (category === "all" || card.dataset.category === category) {
+          card.style.display = "block";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    });
+  
+  // Popup Function
+    document.querySelectorAll("btn").forEach(btn => {
+      btn.addEventListener("click", e => {
+        e.preventDefault();
+        const card = btn.closest(".card");
+        popupImage.src = card.dataset.img;
+        popupTitle.textContent = card.dataset.title;
+        popupDesc.textContent = card.dataset.desc;
+        popupOverlay.style.display = "flex";
+      });
+    });
+
+    closePopup.addEventListener("click", () => {
+      popupOverlay.style.display = "none";
+    });
+
+    // Close popup by clicking outside
+    popupOverlay.addEventListener("click", e => {
+      if (e.target === popupOverlay) popupOverlay.style.display = "none";
+    });
+ 
+  </script>
+  
+</body>
+</html>
